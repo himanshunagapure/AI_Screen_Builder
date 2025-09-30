@@ -1,0 +1,106 @@
+# Angular specific
+frontend-ng/dist/
+frontend-ng/tmp/
+frontend-ng/out-tsc/
+frontend-ng/bazel-out
+frontend-ng/node_modules/
+frontend-ng/.angular/cache
+frontend-ng/coverage
+frontend-ng/.ng_pkg_build/
+frontend-ng/.ng_build/
+frontend-ng/*.log
+frontend-ng/npm-debug.log*
+frontend-ng/.vscode/
+frontend-ng/.idea/
+frontend-ng/*.sublime-*
+frontend-ng/.sass-cache/
+frontend-ng/connect.lock
+frontend-ng/coverage/
+frontend-ng/libpeerconnection.log
+frontend-ng/testem.log
+frontend-ng/typings/
+frontend-ng/e2e/
+frontend-ng/*.tsbuildinfo
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Virtual Environment
+venv/
+backend/venv/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+
+# Local development
+*.local
+
+# Build outputs
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Misc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Playwright
+**/test-results/
+**/playwright-report/
+**/playwright/.cache/
+**/playwright/.local-browsers/
+
+# Python package management
+Pipfile
+Pipfile.lock
+poetry.lock
+pyproject.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# System Files
+.DS_Store
+Thumbs.db

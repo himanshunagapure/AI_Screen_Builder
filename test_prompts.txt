@@ -1,0 +1,1 @@
+need a registration form with username, email, password, and a submit button. Use blue + white theme. Navigation bar at top with Home, About, Contact.
