@@ -1,1 +1,7 @@
-need a registration form with username, email, password, and a submit button. Use blue + white theme. Navigation bar at top with Home, About, Contact.
+1. need a registration form with username, email, password, and a submit button. Use blue + white theme. Navigation bar at top with Home, About, Contact.
+
+2. table of employees (name, role, salary)
+
+3. create a form with name, username, DOB, email, password, and a submit button. 
+
+4. create a dashboard
